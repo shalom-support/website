@@ -1,0 +1,29 @@
+{#- Formulario de donación (Netlify Forms: cada envío llega por email).
+    PENDIENTE DE BOB: mantenerlo así o cambiarlo por un botón de donación real (PayPal, Zeffy...). -#}
+<section class="form-section band-light" id="donation-form">
+  <div class="container narrow">
+    <h2 class="section-heading">{{ form_heading or "Donation Form" }}</h2>
+    <form class="site-form" name="donation" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="donation">
+      <p class="visually-hidden"><label>Don't fill this out: <input name="bot-field"></label></p>
+      <div class="form-row">
+        <label>First Name <span class="req">*</span><input type="text" name="first_name" autocomplete="given-name" required></label>
+        <label>Last Name <span class="req">*</span><input type="text" name="last_name" autocomplete="family-name" required></label>
+      </div>
+      <div class="form-row">
+        <label>Email <span class="req">*</span><input type="email" name="email" autocomplete="email" required></label>
+        <label>Phone <span class="req">*</span><input type="tel" name="phone" autocomplete="tel" required></label>
+      </div>
+      <fieldset>
+        <legend>How would you like to allot the donation?</legend>
+        <label class="check"><input type="checkbox" name="allocation" value="Where it is most needed"> Please use the money where it is most needed</label>
+        <label class="check"><input type="checkbox" name="allocation" value="Body"> Donation for the Body (Health &amp; Physical Wellness)</label>
+        <label class="check"><input type="checkbox" name="allocation" value="Soul"> Donation for the Soul (Nurturing the Mind &amp; Meeting Core Needs)</label>
+        <label class="check"><input type="checkbox" name="allocation" value="Spirit"> Donation for the Spirit (Emotional &amp; Spiritual Wellness)</label>
+      </fieldset>
+      <label>I would like to give this donation in honor of someone:<input type="text" name="in_honor_of"></label>
+      <label>Message:<textarea name="message" rows="5"></textarea></label>
+      <button class="btn btn-large" type="submit">Submit</button>
+    </form>
+  </div>
+</section>

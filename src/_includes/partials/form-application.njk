@@ -1,0 +1,26 @@
+{#- Solicitud de la beca Kadima. El formulario vive en Jotform (cuenta HIPAA de Bob):
+    los documentos se quedan dentro de Jotform y la web solo lo muestra incrustado.
+    Para activarlo, pega la dirección del formulario en el campo "jotform_url" de la página. -#}
+<section class="form-section band-light" id="application-form">
+  <div class="container">
+    {%- if eligibility %}
+    <div class="eligibility">
+      <h2 class="section-heading">{{ eligibility_heading or "Eligibility" }}</h2>
+      <div class="prose">{{ eligibility | md | safe }}</div>
+    </div>
+    {%- endif %}
+
+    {%- if jotform_url %}
+    <div class="jotform-wrap">
+      <iframe class="jotform-frame" src="{{ jotform_url }}" title="Kadima Scholarship application form"
+        allow="geolocation; microphone; camera; fullscreen" loading="lazy"></iframe>
+      <p class="small">Having trouble with the form? <a href="{{ jotform_url }}" target="_blank" rel="noopener">Open it in a new window</a>.</p>
+    </div>
+    {%- else %}
+    <div class="notice">
+      <p><strong>Our online application form is being updated.</strong></p>
+      <p>Please check back soon, or <a href="/contact-us/">contact us</a> and we will be in touch.</p>
+    </div>
+    {%- endif %}
+  </div>
+</section>

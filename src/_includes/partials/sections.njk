@@ -1,0 +1,51 @@
+{#- Bloques de contenido de una página. Cada bloque se edita en el panel (Decap). -#}
+{%- for s in sections %}
+<section class="content-section band-{{ s.style or 'light' }}{% if s.image %} has-image img-{{ s.image_position or 'right' }}{% endif %}">
+  <div class="container">
+    {%- if s.heading %}<h2 class="section-heading">{{ s.heading }}</h2>{% endif %}
+    <div class="section-body">
+      {%- if s.image %}
+      <figure class="section-figure">
+        <img src="{{ s.image }}" alt="{{ s.image_alt or '' }}" loading="lazy">
+      </figure>
+      {%- endif %}
+      {%- if s.text %}
+      <div class="prose">{{ s.text | md | safe }}</div>
+      {%- endif %}
+    </div>
+
+    {%- if s.gallery and s.gallery.length %}
+    <div class="gallery gallery-{{ s.gallery.length }}">
+      {%- for g in s.gallery %}
+      <figure><img src="{{ g.image }}" alt="{{ g.alt or '' }}" loading="lazy"></figure>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+
+    {%- if s.text_after %}
+    <div class="prose prose-after">{{ s.text_after | md | safe }}</div>
+    {%- endif %}
+
+    {%- if s.videos and s.videos.length %}
+    <div class="videos{% if s.videos.length == 1 %} videos-single{% endif %}">
+      {%- for v in s.videos %}
+      <figure class="video">
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/{{ v.youtube_id }}" title="{{ v.title or 'Video' }}" loading="lazy"
+            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        {%- if v.caption %}<figcaption>{{ v.caption | mdInline | safe }}</figcaption>{% endif %}
+      </figure>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+
+    {%- if s.button and s.button.label %}
+    <p class="section-cta">
+      {%- if s.button.lead %}<span class="cta-lead">{{ s.button.lead }}</span>{% endif %}
+      <a class="btn btn-large" href="{{ s.button.url }}">{{ s.button.label }}</a>
+    </p>
+    {%- endif %}
+  </div>
+</section>
+{%- endfor %}
