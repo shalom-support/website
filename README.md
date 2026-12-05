@@ -106,3 +106,4 @@ Es una mezcla de las dos variantes A y B del lienzo de diseño, con el logo redi
 - La página Body se titula "The Body", igual que The Soul y The Spirit.
 - "Soul" usa siempre el subtítulo "Nurturing the Mind & Meeting Core Needs". En la home ponía solo "Meeting Core Needs".
 - Primera publicacion en Ntlify
+- Segunda publicacion en Ntlify para revisar los forms
