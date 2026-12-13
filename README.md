@@ -13,6 +13,8 @@ src/
     index.md              Home
     the-body.md  the-soul.md  the-spirit.md
     support-the-mission.md  apply-for-support.md  contact-us.md
+    apply-for-support.md  Página de elección: dos tarjetas que llevan a cada beca
+    kadima-scholarship.md Beca Kadima, con elegibilidad y formulario Jotform
     grants.md             Beca Good Shepherd (Brian Connor), con su formulario Jotform
     thank-you.md          Página a la que llevan los formularios al enviarse
     404.md
@@ -42,13 +44,16 @@ Cada página interior tiene:
 
 Todo se puede cambiar desde el panel sin tocar código.
 
+## Caché de estilos
+La hoja de estilos se enlaza con `?v=` + un número que cambia en cada despliegue (`src/_data/build.js`). Así los navegadores no se quedan con una versión antigua, aunque `netlify.toml` guarde `/assets/*` en caché 7 días.
+
 ## Formularios
 
 | Página | Formulario | Cómo funciona |
 |---|---|---|
 | Contact Us | contact | Netlify Forms: cada envío llega por email y queda en Netlify > Forms |
 | Support The Mission | donation | Netlify Forms. **Pendiente de Bob:** dejarlo así o poner un botón de donación real (PayPal, Zeffy...) |
-| Apply For Support | Jotform (HIPAA) — *Kadima Scholarship Application* (`263465644321356`) | Incrustado con el script oficial de Jotform. Los datos y documentos se quedan en Jotform |
+| Kadima Scholarship (`/kadima-scholarship/`) | Jotform (HIPAA) — *Kadima Scholarship Application* (`263465644321356`) | Incrustado con el script oficial de Jotform. Los datos y documentos se quedan en Jotform |
 | Good Shepherd Grant (`/grants/`) | Jotform (HIPAA) — *Good Shepherd Grant Application* (`263466044068359`) | Igual |
 
 Al publicar en Netlify hay que activar los avisos por email: Site configuration > Forms > Form notifications > Email, al correo de Bob.

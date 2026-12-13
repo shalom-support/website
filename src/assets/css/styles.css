@@ -265,14 +265,23 @@ a.btn, a.btn:hover { color: var(--white); }
 }
 
 /* ---------- Tarjetas lado a lado (bloques de contenido) ---------- */
-.cards { display: grid; gap: 24px; margin-top: 8px; max-width: 980px; margin-left: auto; margin-right: auto; }
+.cards { display: grid; gap: 28px; max-width: 1040px; margin: 0 auto; }
 .cards-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .cards-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.card { background: var(--white); border-radius: 14px; padding: 30px 30px 32px; display: flex; flex-direction: column; align-items: flex-start; box-shadow: 0 2px 14px rgba(15,42,61,.06); }
-.card-title { font-family: var(--font-title); font-weight: 500; font-size: 28px; color: var(--deep); margin: 0 0 10px; }
-.card-text { flex-grow: 1; margin-bottom: 22px; }
+.card { background: var(--white); border: 1px solid #dfe9eb; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 10px 30px -18px rgba(15,42,61,.35); transition: transform .25s ease, box-shadow .25s ease; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -20px rgba(15,42,61,.45); }
+.card-img { display: block; overflow: hidden; }
+.card-img img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; transition: transform .6s ease; }
+.card:hover .card-img img { transform: scale(1.03); }
+.card-body { padding: 30px 32px 34px; display: flex; flex-direction: column; align-items: flex-start; flex-grow: 1; }
+.card-title { font-family: var(--font-title); font-weight: 400; font-size: clamp(28px, 2.6vw, 34px); line-height: 1.15; color: var(--deep); margin: 0 0 12px; }
+.card-text { flex-grow: 1; margin-bottom: 26px; color: var(--ink-soft); }
 .card-text p { margin: 0; }
-.band-dark .card { color: var(--ink); }
-@media (max-width: 760px) { .cards-2, .cards-3 { grid-template-columns: 1fr; } }
-.content-section.has-cards .section-heading { max-width: 980px; }
+.band-light .card { background: var(--white); }
+.band-mist .card { border-color: transparent; }
+.content-section.has-cards { padding-top: 40px; }
+.content-section.has-cards .section-heading { max-width: 1040px; }
+.content-section.has-cards + .content-section .prose { text-align: center; }
+@media (max-width: 760px) { .cards-2, .cards-3 { grid-template-columns: 1fr; } .card-body { padding: 24px 24px 28px; } }
+@media (prefers-reduced-motion: reduce) { .card, .card:hover, .card-img img { transform: none !important; } }
 #application-form { scroll-margin-top: 110px; }

@@ -43,7 +43,7 @@ sections:
 
       Applications are reviewed on a case-by-case basis by a Shalom Support committee, which votes on both approval and the amount awarded. Awards are limited by available funding.
 
-      You can apply online using the form below. If you have any questions, please [contact us](/contact-us/).
+      You can apply online using the form below. If you have any questions, please [contact us](/contact-us/). Looking for help with preventative heart care instead? See the [Kadima Scholarship](/kadima-scholarship/).
 form: application
 jotform_url: "https://form.jotform.com/263466044068359"
 jotform_title: "Good Shepherd Grant application form"

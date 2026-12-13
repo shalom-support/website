@@ -15,12 +15,15 @@
     </div>
 
     {%- if s.cards and s.cards.length %}
-    <div class="cards cards-{{ s.cards.length }}">
+    <div class="cards cards-{{ s.cards.length }}{% if s.cards[0].image %} cards-photo{% endif %}">
       {%- for c in s.cards %}
       <article class="card">
+        {%- if c.image %}<a class="card-img" href="{{ c.url }}" tabindex="-1" aria-hidden="true"><img src="{{ c.image }}" alt="{{ c.image_alt or '' }}" loading="lazy"></a>{% endif %}
+        <div class="card-body">
         <h3 class="card-title">{{ c.title }}</h3>
         {%- if c.text %}<div class="card-text">{{ c.text | md | safe }}</div>{% endif %}
         {%- if c.button_label %}<a class="btn" href="{{ c.url }}">{{ c.button_label }}</a>{% endif %}
+        </div>
       </article>
       {%- endfor %}
     </div>

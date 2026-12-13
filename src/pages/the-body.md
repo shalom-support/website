@@ -35,5 +35,5 @@ sections:
     button:
       lead: "If you are interested in applying for financial assistance, click here:"
       label: Apply for Kadima Scholarship
-      url: /apply-for-support/
+      url: /kadima-scholarship/
 ---
