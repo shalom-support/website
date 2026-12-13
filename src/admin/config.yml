@@ -74,6 +74,16 @@ collections:
               - { label: "Image beside the text", name: image, widget: image, required: false }
               - { label: "Image description (for accessibility)", name: image_alt, widget: string, required: false }
               - { label: "Image position", name: image_position, widget: select, options: [left, right], default: right, required: false }
+              - label: "Cards (side by side)"
+                name: cards
+                widget: list
+                required: false
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Title", name: title, widget: string }
+                  - { label: "Text", name: text, widget: text, required: false }
+                  - { label: "Button label", name: button_label, widget: string, required: false }
+                  - { label: "Button link", name: url, widget: string, required: false }
               - label: "Photo gallery"
                 name: gallery
                 widget: list
@@ -130,6 +140,16 @@ collections:
               - { label: "Image beside the text", name: image, widget: image, required: false }
               - { label: "Image description (for accessibility)", name: image_alt, widget: string, required: false }
               - { label: "Image position", name: image_position, widget: select, options: [left, right], default: right, required: false }
+              - label: "Cards (side by side)"
+                name: cards
+                widget: list
+                required: false
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Title", name: title, widget: string }
+                  - { label: "Text", name: text, widget: text, required: false }
+                  - { label: "Button label", name: button_label, widget: string, required: false }
+                  - { label: "Button link", name: url, widget: string, required: false }
               - label: "Photo gallery"
                 name: gallery
                 widget: list
@@ -186,6 +206,16 @@ collections:
               - { label: "Image beside the text", name: image, widget: image, required: false }
               - { label: "Image description (for accessibility)", name: image_alt, widget: string, required: false }
               - { label: "Image position", name: image_position, widget: select, options: [left, right], default: right, required: false }
+              - label: "Cards (side by side)"
+                name: cards
+                widget: list
+                required: false
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Title", name: title, widget: string }
+                  - { label: "Text", name: text, widget: text, required: false }
+                  - { label: "Button label", name: button_label, widget: string, required: false }
+                  - { label: "Button link", name: url, widget: string, required: false }
               - label: "Photo gallery"
                 name: gallery
                 widget: list
@@ -242,6 +272,16 @@ collections:
               - { label: "Image beside the text", name: image, widget: image, required: false }
               - { label: "Image description (for accessibility)", name: image_alt, widget: string, required: false }
               - { label: "Image position", name: image_position, widget: select, options: [left, right], default: right, required: false }
+              - label: "Cards (side by side)"
+                name: cards
+                widget: list
+                required: false
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Title", name: title, widget: string }
+                  - { label: "Text", name: text, widget: text, required: false }
+                  - { label: "Button label", name: button_label, widget: string, required: false }
+                  - { label: "Button link", name: url, widget: string, required: false }
               - label: "Photo gallery"
                 name: gallery
                 widget: list
@@ -299,6 +339,16 @@ collections:
               - { label: "Image beside the text", name: image, widget: image, required: false }
               - { label: "Image description (for accessibility)", name: image_alt, widget: string, required: false }
               - { label: "Image position", name: image_position, widget: select, options: [left, right], default: right, required: false }
+              - label: "Cards (side by side)"
+                name: cards
+                widget: list
+                required: false
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Title", name: title, widget: string }
+                  - { label: "Text", name: text, widget: text, required: false }
+                  - { label: "Button label", name: button_label, widget: string, required: false }
+                  - { label: "Button link", name: url, widget: string, required: false }
               - label: "Photo gallery"
                 name: gallery
                 widget: list
@@ -359,6 +409,16 @@ collections:
               - { label: "Image beside the text", name: image, widget: image, required: false }
               - { label: "Image description (for accessibility)", name: image_alt, widget: string, required: false }
               - { label: "Image position", name: image_position, widget: select, options: [left, right], default: right, required: false }
+              - label: "Cards (side by side)"
+                name: cards
+                widget: list
+                required: false
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Title", name: title, widget: string }
+                  - { label: "Text", name: text, widget: text, required: false }
+                  - { label: "Button label", name: button_label, widget: string, required: false }
+                  - { label: "Button link", name: url, widget: string, required: false }
               - label: "Photo gallery"
                 name: gallery
                 widget: list
@@ -417,6 +477,16 @@ collections:
               - { label: "Image beside the text", name: image, widget: image, required: false }
               - { label: "Image description (for accessibility)", name: image_alt, widget: string, required: false }
               - { label: "Image position", name: image_position, widget: select, options: [left, right], default: right, required: false }
+              - label: "Cards (side by side)"
+                name: cards
+                widget: list
+                required: false
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Title", name: title, widget: string }
+                  - { label: "Text", name: text, widget: text, required: false }
+                  - { label: "Button label", name: button_label, widget: string, required: false }
+                  - { label: "Button link", name: url, widget: string, required: false }
               - label: "Photo gallery"
                 name: gallery
                 widget: list
@@ -471,6 +541,14 @@ collections:
               - { label: "Label", name: label, widget: string }
               - { label: "Link", name: url, widget: string }
               - { label: "Show as button", name: highlight, widget: boolean, default: false, required: false }
+          - label: "Extra links in the footer"
+            name: footer_links
+            widget: list
+            required: false
+            summary: "{{fields.label}}"
+            fields:
+              - { label: "Label", name: label, widget: string }
+              - { label: "Link", name: url, widget: string }
       - name: branches
         label: "The three branches (Body, Soul, Spirit cards)"
         file: "src/_data/branches.json"

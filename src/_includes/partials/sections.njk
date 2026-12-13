@@ -1,6 +1,6 @@
 {#- Bloques de contenido de una página. Cada bloque se edita en el panel (Decap). -#}
 {%- for s in sections %}
-<section class="content-section band-{{ s.style or 'light' }}{% if s.image %} has-image img-{{ s.image_position or 'right' }}{% endif %}">
+<section class="content-section band-{{ s.style or 'light' }}{% if s.cards and s.cards.length %} has-cards{% endif %}{% if s.image %} has-image img-{{ s.image_position or 'right' }}{% endif %}">
   <div class="container">
     {%- if s.heading %}<h2 class="section-heading">{{ s.heading }}</h2>{% endif %}
     <div class="section-body">
@@ -13,6 +13,18 @@
       <div class="prose">{{ s.text | md | safe }}</div>
       {%- endif %}
     </div>
+
+    {%- if s.cards and s.cards.length %}
+    <div class="cards cards-{{ s.cards.length }}">
+      {%- for c in s.cards %}
+      <article class="card">
+        <h3 class="card-title">{{ c.title }}</h3>
+        {%- if c.text %}<div class="card-text">{{ c.text | md | safe }}</div>{% endif %}
+        {%- if c.button_label %}<a class="btn" href="{{ c.url }}">{{ c.button_label }}</a>{% endif %}
+      </article>
+      {%- endfor %}
+    </div>
+    {%- endif %}
 
     {%- if s.gallery and s.gallery.length %}
     <div class="gallery gallery-{{ s.gallery.length }}">

@@ -11,6 +11,9 @@
         {%- for item in site.nav %}
         <li><a href="{{ item.url }}">{{ item.label }}</a></li>
         {%- endfor %}
+        {%- for item in site.footer_links %}
+        <li><a href="{{ item.url }}">{{ item.label }}</a></li>
+        {%- endfor %}
       </ul>
       <p class="footer-small">{{ site.footer_text }} · &copy; {% year %} {{ site.name }}{% if site.contact_email %} · <a class="mail" href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>{% endif %}</p>
     </div>

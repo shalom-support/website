@@ -30,5 +30,11 @@
   ],
   "logo_white": "/assets/img/logo/shalom-support-horizontal-blanco.svg",
   "logo_vertical": "/assets/img/logo/shalom-support-vertical.svg",
-  "symbol": "/assets/img/logo/shalom-simbolo.svg"
+  "symbol": "/assets/img/logo/shalom-simbolo.svg",
+  "footer_links": [
+    {
+      "label": "Good Shepherd Grant",
+      "url": "/grants/"
+    }
+  ]
 }

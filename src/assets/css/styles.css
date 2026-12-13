@@ -263,3 +263,16 @@ a.btn, a.btn:hover { color: var(--white); }
   .home-quote { margin-top: 32px; }
   .footer-inner { flex-direction: column; align-items: flex-start; }
 }
+
+/* ---------- Tarjetas lado a lado (bloques de contenido) ---------- */
+.cards { display: grid; gap: 24px; margin-top: 8px; max-width: 980px; margin-left: auto; margin-right: auto; }
+.cards-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cards-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.card { background: var(--white); border-radius: 14px; padding: 30px 30px 32px; display: flex; flex-direction: column; align-items: flex-start; box-shadow: 0 2px 14px rgba(15,42,61,.06); }
+.card-title { font-family: var(--font-title); font-weight: 500; font-size: 28px; color: var(--deep); margin: 0 0 10px; }
+.card-text { flex-grow: 1; margin-bottom: 22px; }
+.card-text p { margin: 0; }
+.band-dark .card { color: var(--ink); }
+@media (max-width: 760px) { .cards-2, .cards-3 { grid-template-columns: 1fr; } }
+.content-section.has-cards .section-heading { max-width: 980px; }
+#application-form { scroll-margin-top: 110px; }

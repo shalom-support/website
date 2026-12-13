@@ -11,14 +11,15 @@ intro: "We love helping people on their journey to wholeness – how can we help
 sections:
   - style: mist
     heading: Two ways we can help
-    text: |-
-      **The Kadima Scholarship** helps cover advanced, preventative heart and stroke care at Kadima Center. You can apply below.
-
-      **The Good Shepherd Grant** offers practical help for urgent or unexpected hardships, such as medical bills, emergency housing, transportation, food or childcare.
-    button:
-      lead: "Facing an urgent hardship?"
-      label: Apply for the Good Shepherd Grant
-      url: /grants/
+    cards:
+      - title: The Kadima Scholarship
+        text: "Financial help for advanced, preventative heart attack and stroke care through the Optimal Health Program at Kadima Center."
+        button_label: Apply for the Kadima Scholarship
+        url: "#application-form"
+      - title: The Good Shepherd Grant
+        text: "Practical help for urgent or unexpected hardships, such as medical bills, emergency housing, transportation, food or childcare."
+        button_label: Apply for the Good Shepherd Grant
+        url: /grants/
   - style: light
     heading: The Kadima Scholarship
     text: |-
