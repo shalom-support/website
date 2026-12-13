@@ -214,7 +214,8 @@ a.btn, a.btn:hover { color: var(--white); }
 .eligibility { background: var(--mist); border-left: 3px solid var(--olive); border-radius: 0 var(--radius) var(--radius) 0; padding: 28px 32px; margin: 0 auto 36px; max-width: 860px; }
 .eligibility .section-heading { font-size: 28px; }
 .eligibility .section-heading::after { display: none; }
-.jotform-frame { width: 100%; min-height: 1600px; border: 0; }
+.jotform-frame { width: 100%; min-width: 100%; height: 1200px; border: 0; display: block; }
+.jotform-wrap { max-width: 820px; margin: 0 auto; }
 .notice { background: var(--mist); padding: 32px; text-align: center; border-radius: var(--radius); max-width: 860px; margin: 0 auto; }
 .small { font-size: 15px; color: var(--ink-soft); }
 

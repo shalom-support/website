@@ -9,6 +9,16 @@ hero:
   title: Apply For Support
 intro: "We love helping people on their journey to wholeness – how can we help you? Simply fill out the application form and we will be in touch!"
 sections:
+  - style: mist
+    heading: Two ways we can help
+    text: |-
+      **The Kadima Scholarship** helps cover advanced, preventative heart and stroke care at Kadima Center. You can apply below.
+
+      **The Good Shepherd Grant** offers practical help for urgent or unexpected hardships, such as medical bills, emergency housing, transportation, food or childcare.
+    button:
+      lead: "Facing an urgent hardship?"
+      label: Apply for the Good Shepherd Grant
+      url: /grants/
   - style: light
     heading: The Kadima Scholarship
     text: |-
@@ -21,5 +31,6 @@ form: application
 eligibility_heading: Eligibility
 eligibility: "Applicants who wish to apply for the Kadima scholarship should have a family income at or below 400 percent of the US poverty threshold. While exceptions can be considered in extraordinary circumstances, we believe there should be both a medical and financial need to be eligible for an award."
 # Dirección del formulario de Jotform (HIPAA). Vacío = se muestra un aviso de "formulario en preparación".
-jotform_url: ""
+jotform_url: "https://form.jotform.com/263465644321356"
+jotform_title: "Kadima Scholarship application form"
 ---

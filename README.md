@@ -13,6 +13,7 @@ src/
     index.md              Home
     the-body.md  the-soul.md  the-spirit.md
     support-the-mission.md  apply-for-support.md  contact-us.md
+    grants.md             Beca Good Shepherd (Brian Connor), con su formulario Jotform
     thank-you.md          Página a la que llevan los formularios al enviarse
     404.md
   _data/site.json         Nombre, menú, pie, email de contacto
@@ -47,7 +48,8 @@ Todo se puede cambiar desde el panel sin tocar código.
 |---|---|---|
 | Contact Us | contact | Netlify Forms: cada envío llega por email y queda en Netlify > Forms |
 | Support The Mission | donation | Netlify Forms. **Pendiente de Bob:** dejarlo así o poner un botón de donación real (PayPal, Zeffy...) |
-| Apply For Support | Jotform (HIPAA) | Se incrusta el formulario de Jotform de Bob pegando su dirección en el campo `jotform_url`. Mientras esté vacío sale el aviso "formulario en preparación" |
+| Apply For Support | Jotform (HIPAA) — *Kadima Scholarship Application* (`263465644321356`) | Incrustado con el script oficial de Jotform. Los datos y documentos se quedan en Jotform |
+| Good Shepherd Grant (`/grants/`) | Jotform (HIPAA) — *Good Shepherd Grant Application* (`263466044068359`) | Igual |
 
 Al publicar en Netlify hay que activar los avisos por email: Site configuration > Forms > Form notifications > Email, al correo de Bob.
 
@@ -105,5 +107,3 @@ Es una mezcla de las dos variantes A y B del lienzo de diseño, con el logo redi
 - Erratas corregidas en The Spirit: "Though partnering" → "Through partnering" y "struggling manage" → "struggling to manage".
 - La página Body se titula "The Body", igual que The Soul y The Spirit.
 - "Soul" usa siempre el subtítulo "Nurturing the Mind & Meeting Core Needs". En la home ponía solo "Meeting Core Needs".
-- Primera publicacion en Ntlify
-- Segunda publicacion en Ntlify para revisar los forms
