@@ -156,6 +156,11 @@ a.btn, a.btn:hover { color: var(--white); }
 .has-image.img-right .section-figure { order: 2; }
 .section-figure { margin: 0; }
 .section-figure img { width: 100%; border-radius: var(--radius); box-shadow: 0 24px 48px -24px rgba(10,31,46,.45); }
+.section-figure figcaption { margin-top: 14px; font-family: var(--font-display, 'Frank Ruhl Libre', serif); font-size: 1.05rem; color: var(--deep, #0f2a3d); text-align: center; }
+/* Retrato (foto vertical pequeña, p. ej. Pastor Brian Connor) */
+.has-image.img-portrait .section-body { grid-template-columns: 280px minmax(0, 1fr); align-items: start; gap: 56px; }
+.has-image.img-portrait.img-right .section-body { grid-template-columns: minmax(0, 1fr) 280px; }
+.img-portrait .section-figure img { aspect-ratio: 395 / 586; object-fit: cover; }
 
 .gallery { display: grid; gap: 14px; margin-top: 40px; }
 .gallery figure { margin: 0; overflow: hidden; border-radius: var(--radius); }
@@ -247,6 +252,8 @@ a.btn, a.btn:hover { color: var(--white); }
   .mission-text { margin: 0 auto; }
   .has-image .section-body { grid-template-columns: 1fr; gap: 32px; }
   .has-image.img-right .section-figure { order: 0; }
+  .has-image.img-portrait .section-body, .has-image.img-portrait.img-right .section-body { grid-template-columns: 1fr; }
+  .img-portrait .section-figure { max-width: 260px; margin: 0 auto; }
   .branch-grid { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; gap: 28px; }
   .videos { grid-template-columns: 1fr; }
   .gallery-4, .gallery-3 { grid-template-columns: 1fr 1fr; }

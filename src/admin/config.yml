@@ -74,6 +74,8 @@ collections:
               - { label: "Image beside the text", name: image, widget: image, required: false }
               - { label: "Image description (for accessibility)", name: image_alt, widget: string, required: false }
               - { label: "Image position", name: image_position, widget: select, options: [left, right], default: right, required: false }
+              - { label: "Image caption", name: image_caption, widget: string, required: false }
+              - { label: "Image shape", name: image_style, widget: select, options: [{label: "Standard", value: standard}, {label: "Portrait (small, vertical photo)", value: portrait}], default: standard, required: false }
               - label: "Cards (side by side)"
                 name: cards
                 widget: list
@@ -142,6 +144,8 @@ collections:
               - { label: "Image beside the text", name: image, widget: image, required: false }
               - { label: "Image description (for accessibility)", name: image_alt, widget: string, required: false }
               - { label: "Image position", name: image_position, widget: select, options: [left, right], default: right, required: false }
+              - { label: "Image caption", name: image_caption, widget: string, required: false }
+              - { label: "Image shape", name: image_style, widget: select, options: [{label: "Standard", value: standard}, {label: "Portrait (small, vertical photo)", value: portrait}], default: standard, required: false }
               - label: "Cards (side by side)"
                 name: cards
                 widget: list
@@ -210,6 +214,8 @@ collections:
               - { label: "Image beside the text", name: image, widget: image, required: false }
               - { label: "Image description (for accessibility)", name: image_alt, widget: string, required: false }
               - { label: "Image position", name: image_position, widget: select, options: [left, right], default: right, required: false }
+              - { label: "Image caption", name: image_caption, widget: string, required: false }
+              - { label: "Image shape", name: image_style, widget: select, options: [{label: "Standard", value: standard}, {label: "Portrait (small, vertical photo)", value: portrait}], default: standard, required: false }
               - label: "Cards (side by side)"
                 name: cards
                 widget: list
@@ -278,6 +284,8 @@ collections:
               - { label: "Image beside the text", name: image, widget: image, required: false }
               - { label: "Image description (for accessibility)", name: image_alt, widget: string, required: false }
               - { label: "Image position", name: image_position, widget: select, options: [left, right], default: right, required: false }
+              - { label: "Image caption", name: image_caption, widget: string, required: false }
+              - { label: "Image shape", name: image_style, widget: select, options: [{label: "Standard", value: standard}, {label: "Portrait (small, vertical photo)", value: portrait}], default: standard, required: false }
               - label: "Cards (side by side)"
                 name: cards
                 widget: list
@@ -347,6 +355,8 @@ collections:
               - { label: "Image beside the text", name: image, widget: image, required: false }
               - { label: "Image description (for accessibility)", name: image_alt, widget: string, required: false }
               - { label: "Image position", name: image_position, widget: select, options: [left, right], default: right, required: false }
+              - { label: "Image caption", name: image_caption, widget: string, required: false }
+              - { label: "Image shape", name: image_style, widget: select, options: [{label: "Standard", value: standard}, {label: "Portrait (small, vertical photo)", value: portrait}], default: standard, required: false }
               - label: "Cards (side by side)"
                 name: cards
                 widget: list
@@ -414,6 +424,8 @@ collections:
               - { label: "Image beside the text", name: image, widget: image, required: false }
               - { label: "Image description (for accessibility)", name: image_alt, widget: string, required: false }
               - { label: "Image position", name: image_position, widget: select, options: [left, right], default: right, required: false }
+              - { label: "Image caption", name: image_caption, widget: string, required: false }
+              - { label: "Image shape", name: image_style, widget: select, options: [{label: "Standard", value: standard}, {label: "Portrait (small, vertical photo)", value: portrait}], default: standard, required: false }
               - label: "Cards (side by side)"
                 name: cards
                 widget: list
@@ -486,6 +498,8 @@ collections:
               - { label: "Image beside the text", name: image, widget: image, required: false }
               - { label: "Image description (for accessibility)", name: image_alt, widget: string, required: false }
               - { label: "Image position", name: image_position, widget: select, options: [left, right], default: right, required: false }
+              - { label: "Image caption", name: image_caption, widget: string, required: false }
+              - { label: "Image shape", name: image_style, widget: select, options: [{label: "Standard", value: standard}, {label: "Portrait (small, vertical photo)", value: portrait}], default: standard, required: false }
               - label: "Cards (side by side)"
                 name: cards
                 widget: list
@@ -556,6 +570,8 @@ collections:
               - { label: "Image beside the text", name: image, widget: image, required: false }
               - { label: "Image description (for accessibility)", name: image_alt, widget: string, required: false }
               - { label: "Image position", name: image_position, widget: select, options: [left, right], default: right, required: false }
+              - { label: "Image caption", name: image_caption, widget: string, required: false }
+              - { label: "Image shape", name: image_style, widget: select, options: [{label: "Standard", value: standard}, {label: "Portrait (small, vertical photo)", value: portrait}], default: standard, required: false }
               - label: "Cards (side by side)"
                 name: cards
                 widget: list

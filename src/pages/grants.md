@@ -11,6 +11,11 @@ hero:
 intro: "Practical, tangible support for individuals and families facing adverse or unexpected circumstances that require outside intervention."
 sections:
   - style: light
+    image: /assets/img/brian-connor.jpg
+    image_alt: "Pastor Brian Nichols Connor, smiling, wearing a cap and a denim jacket"
+    image_caption: Pastor Brian Nichols Connor
+    image_position: left
+    image_style: portrait
     text: |-
       The Brian Nichols Connor Good Shepherd Grant was established in 2026 through Shalom Support to honor the life and legacy of Pastor Brian Nichols Connor, a man who loved God wholeheartedly and loved people with *hesed* love: enduring, faithful, and action-oriented compassion.
 

@@ -112,3 +112,8 @@ Es una mezcla de las dos variantes A y B del lienzo de diseño, con el logo redi
 - Erratas corregidas en The Spirit: "Though partnering" → "Through partnering" y "struggling manage" → "struggling to manage".
 - La página Body se titula "The Body", igual que The Soul y The Spirit.
 - "Soul" usa siempre el subtítulo "Nurturing the Mind & Meeting Core Needs". En la home ponía solo "Meeting Core Needs".
+
+
+## Cambios 17/12/2026
+- Foto del Pastor Brian Nichols Connor en /grants/ (`src/assets/img/brian-connor.jpg`, enviada por Bob el 14/12).
+- Nuevo estilo de imagen "Portrait" en los bloques de contenido: foto vertical pequeña con pie de foto. En el panel: *Image shape* = Portrait e *Image caption*.
