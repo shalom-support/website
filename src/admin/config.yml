@@ -324,8 +324,10 @@ collections:
                   - { label: "Text before the button", name: lead, widget: string, required: false }
                   - { label: "Button label", name: label, widget: string, required: false }
                   - { label: "Button link", name: url, widget: string, required: false }
-          - { label: "form", name: form, widget: hidden, default: "donation" }
+          - { label: "form", name: form, widget: hidden, default: "zeffy" }
           - { label: "Donation form heading", name: form_heading, widget: string, required: false }
+          - { label: "Text above the donation form", name: form_text, widget: text, required: false }
+          - { label: "Zeffy donation page link", name: zeffy_url, widget: string, required: false, hint: "Public link of the Zeffy campaign (Zeffy > Campaigns > ... > Share > Copy link)" }
       - name: apply-for-support
         label: "Apply For Support"
         file: "src/pages/apply-for-support.md"

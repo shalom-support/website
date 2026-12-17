@@ -292,3 +292,9 @@ a.btn, a.btn:hover { color: var(--white); }
 @media (max-width: 760px) { .cards-2, .cards-3 { grid-template-columns: 1fr; } .card-body { padding: 24px 24px 28px; } }
 @media (prefers-reduced-motion: reduce) { .card, .card:hover, .card-img img { transform: none !important; } }
 #application-form { scroll-margin-top: 110px; }
+
+/* Donaciones con Zeffy */
+.zeffy-wrap { max-width: 820px; }
+.zeffy-wrap .form-intro { text-align: center; margin: 0 auto 28px; max-width: var(--col, 680px); }
+.zeffy-embed { min-height: 520px; }
+.zeffy-alt { text-align: center; font-size: .95rem; color: var(--ink-soft); margin-top: 18px; }

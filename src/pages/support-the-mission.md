@@ -11,6 +11,8 @@ intro: "It's a joy to do life on mission, and we would love to invite you into t
 sections:
   - style: light
     text: "We are a 501c3 public charity so all donations are tax deductible."
-form: donation
-form_heading: Donation Form
+form: zeffy
+form_heading: Make a donation
+form_text: "Give once or every month. Donations are processed securely by Zeffy, and you will receive a tax receipt by email."
+zeffy_url: "https://www.zeffy.com/en-US/donation-form/donate-to-make-a-difference-5892"
 ---

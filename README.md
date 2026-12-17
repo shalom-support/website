@@ -117,3 +117,4 @@ Es una mezcla de las dos variantes A y B del lienzo de diseño, con el logo redi
 ## Cambios 17/12/2026
 - Foto del Pastor Brian Nichols Connor en /grants/ (`src/assets/img/brian-connor.jpg`, enviada por Bob el 14/12).
 - Nuevo estilo de imagen "Portrait" en los bloques de contenido: foto vertical pequeña con pie de foto. En el panel: *Image shape* = Portrait e *Image caption*.
+- Donaciones con **Zeffy** en Support The Mission (sustituye al formulario de donación de Netlify, que no permitía pagar). Campaña: https://www.zeffy.com/en-US/donation-form/donate-to-make-a-difference-5892. El enlace se cambia en el panel (*Zeffy donation page link*). Parcial: `src/_includes/partials/form-zeffy.njk`.
