@@ -21,7 +21,7 @@ sections:
     gallery:
       - image: /assets/img/soul-uganda-meal.jpg
         alt: "Children sharing a meal outdoors under a tree in Nalango village, Uganda"
-    text_after: "One example of this is the King of Kings School in the Kimuli district of Uganda. Nalango village in the Kimuli district is a remote area where the children struggle with food scarcity and access to education. Shalom Support is partnering with two other non-profits, [New Identity Uganda](https://newidentityug.org/) and [No Boundaries International](https://www.nbint.org/), to provide educational fees and a daily meal so the children in this region can break the cycle of poverty and have a chance at succeeding in life."
+    text_after: "One example of this is the King of Kings School in the Kimuli district of Uganda. Nalango village in the Kimuli district is a remote area where the children struggle with food scarcity and access to education. Shalom Support is partnering with two other non-profits, New Identity Uganda and [No Boundaries International](https://www.nbint.org/), to provide educational fees and a daily meal so the children in this region can break the cycle of poverty and have a chance at succeeding in life."
   - style: light
     videos:
       - youtube_id: QXNPunE9CxA
